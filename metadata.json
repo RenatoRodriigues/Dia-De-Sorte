@@ -1,0 +1,5 @@
+{
+  "name": "DIA DE SORTE - Analisador Inteligente",
+  "description": "Aplicativo para gerenciar sequências do Dia de Sorte com motor de previsão baseado em padrões estatísticos e histórico de acertos.",
+  "requestFramePermissions": []
+}
